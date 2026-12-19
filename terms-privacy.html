@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORTIS by Axon Labs — Syarat, Ketentuan & Kebijakan Privasi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar glass">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/fortis_logo.jpg" alt="FORTIS Logo" class="brand-logo" />
+        <span>FORTIS</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" id="backHomeLink">Beranda</a>
+        <button id="tpLangToggle" class="lang-btn" type="button">EN / ID</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section legal-doc">
+    <article class="card glass" id="legalContentId">
+      <h1>Syarat, Ketentuan & Kebijakan Privasi FORTIS</h1>
+      <p class="tiny-note">Diterbitkan oleh Axon Labs • Pembaruan terakhir: 15 Desember 2026</p>
+
+      <h2>1. Lisensi & Uji Coba Gratis</h2>
+      <p>Setiap instalasi pertama aplikasi FORTIS mendapatkan masa uji coba gratis selama 14 hari dengan akses penuh fitur Pro. Setelah masa uji coba berakhir, akun otomatis beralih ke paket Basic Free kecuali Anda mengaktifkan paket Pro atau Ultra.</p>
+
+      <h2>2. Pembayaran & Aktivasi Paket</h2>
+      <p>Pembelian paket Pro dan Ultra melalui QRIS bersifat prabayar sesuai durasi yang dipilih (bulanan atau tahunan) dan terikat langsung pada identitas perangkat Anda. Aktivasi berlangsung otomatis setelah pembayaran terkonfirmasi.</p>
+
+      <h2>3. Penafian Kesehatan & Keselamatan Latihan</h2>
+      <p>Seluruh program latihan di FORTIS—termasuk program kekuatan umum dan persiapan tes kesamaptaan jasmani—disusun sebagai panduan edukatif dan kebugaran. Pastikan kondisi fisik Anda layak berolahraga dan hentikan latihan segera jika mengalami nyeri tajam, pusing, atau sesak napas.</p>
+
+      <h2>4. Kebijakan Privasi</h2>
+      <p>Axon Labs hanya menyimpan data profil fisik dasar (tinggi, berat, target latihan), catatan progres latihan Anda, serta identitas perangkat untuk keperluan sinkronisasi lisensi. Kami tidak menjual atau membagikan data pribadi Anda kepada pihak ketiga untuk keperluan iklan.</p>
+
+      <h2>5. Pembaruan Aplikasi & Kontak Dukungan</h2>
+      <p>Untuk menjaga keamanan dan keandalan layanan, FORTIS dapat mewajibkan pembaruan ke versi resmi terbaru apabila versi aplikasi yang digunakan sudah tidak didukung. Pertanyaan terkait lisensi atau privasi dapat dikirimkan ke <strong>fortis.axonlabs@gmail.com</strong>.</p>
+    </article>
+
+    <article class="card glass hidden" id="legalContentEn">
+      <h1>FORTIS Terms of Service & Privacy Policy</h1>
+      <p class="tiny-note">Published by Axon Labs • Last updated: December 15, 2026</p>
+
+      <h2>1. Licensing & Free Trial</h2>
+      <p>Every first-time installation of FORTIS receives a 14-day free trial with full Pro access. Once the trial ends, the app automatically transitions to the Basic Free tier unless you upgrade to Pro or Ultra.</p>
+
+      <h2>2. Payments & Plan Activation</h2>
+      <p>Pro and Ultra subscriptions paid via QRIS are prepaid for the selected billing cycle (monthly or yearly) and are bound directly to your device identifier. Activation occurs automatically upon payment confirmation.</p>
+
+      <h2>3. Health & Training Disclaimer</h2>
+      <p>All training programs in FORTIS—including general strength conditioning and physical readiness tracks—are provided for fitness and educational purposes. Ensure you are medically fit to exercise and stop immediately if you experience sharp pain, dizziness, or shortness of breath.</p>
+
+      <h2>4. Privacy Policy</h2>
+      <p>Axon Labs stores only essential physical profile metrics (height, weight, training goals), your workout logs, and a device identifier required to manage your active license. We never sell or share your personal data with third parties for advertising.</p>
+
+      <h2>5. App Updates & Support Contact</h2>
+      <p>To protect service reliability and account integrity, FORTIS may require updating to the latest official release when older application versions are no longer supported. For support or privacy inquiries, contact <strong>fortis.axonlabs@gmail.com</strong>.</p>
+    </article>
+  </main>
+
+  <script>
+    const btn = document.getElementById("tpLangToggle");
+    const idDoc = document.getElementById("legalContentId");
+    const enDoc = document.getElementById("legalContentEn");
+    const back = document.getElementById("backHomeLink");
+    let lang = "id";
+    btn.addEventListener("click", () => {
+      lang = lang === "id" ? "en" : "id";
+      idDoc.classList.toggle("hidden", lang !== "id");
+      enDoc.classList.toggle("hidden", lang !== "en");
+      back.textContent = lang === "id" ? "Beranda" : "Home";
+    });
+  </script>
+</body>
+</html>
