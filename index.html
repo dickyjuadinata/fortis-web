@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,9 +14,9 @@
         <span>FORTIS</span>
       </a>
       <nav class="nav-links">
-        <a href="#programs" data-i18n="nav_programs">Program</a>
-        <a href="#pricing" data-i18n="nav_pricing">Harga</a>
-        <a href="terms-privacy.html" data-i18n="nav_terms">Syarat & Privasi</a>
+        <a href="#programs" data-i18n="nav_programs">Programs</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="terms-privacy.html" data-i18n="nav_terms">Terms &amp; Privacy</a>
         <button id="langToggle" class="lang-btn" type="button">EN / ID</button>
       </nav>
     </div>
@@ -24,102 +24,104 @@
 
   <main>
     <section class="hero container">
-      <div class="pill-badge" data-i18n="hero_badge">14-DAY FREE PRO TRIAL • TANPA LOGIN RUMIT</div>
-      <h1 data-i18n="hero_title">Fortis Kekuatan Sejati. Berbasis Sains & Terukur.</h1>
+      <div class="pill-badge" data-i18n="hero_badge">14-DAY FREE PRO TRIAL • ZERO SIGN-UP FRICTION</div>
+      <h1 data-i18n="hero_title">Forge Real Strength. Science-Backed &amp; Measurable.</h1>
       <p class="hero-sub" data-i18n="hero_sub">
-        Program latihan personal berdasarkan ketersediaan alat dan asesmen fisik Anda—mulai dari Fat Loss, Muscle Gain, hingga persiapan khusus seleksi Kesamaptaan Taruna/Taruni, Polri, dan TNI.
+        Personalized training built from your exact equipment inventory and physical baseline—from Fat Loss and Home Gym barbell setups (3 cm / 5 cm) to specialized Police, Military &amp; Service Academy Samapta readiness tracks.
       </p>
       <div class="download-row">
         <a href="#download-android" id="btnDownloadAndroid" class="btn btn-primary" data-i18n="dl_android">
-          Unduh Android (APK)
+          Download Android (APK)
         </a>
         <a href="#download-ios" id="btnDownloadIos" class="btn btn-glass" data-i18n="dl_ios">
-          Unduh iOS (App Store)
+          Download iOS (App Store)
         </a>
       </div>
-      <p class="tiny-note" data-i18n="dl_note">Unduh langsung tanpa formulir pendaftaran. Uji coba Pro 14 hari aktif otomatis sejak instalasi pertama.</p>
+      <p class="tiny-note" data-i18n="dl_note">Direct download with zero required forms. Your 14-day Pro trial activates automatically on first launch.</p>
     </section>
 
     <section id="programs" class="container section">
-      <h2 class="section-title" data-i18n="prog_title">Kurikulum Adaptif & Berbasis Sains</h2>
+      <h2 class="section-title" data-i18n="prog_title">Science-Based Adaptive Curriculum</h2>
       <div class="grid-3">
         <article class="card glass">
           <span class="tag-free">BASIC FREE</span>
           <h3 data-i18n="p1_title">Bodyweight Foundation</h3>
-          <p data-i18n="p1_desc">Pola gerak dasar tanpa alat, timer istirahat otomatis, kalkulator BMI/TDEE, dan riwayat 7 sesi terakhir.</p>
+          <p data-i18n="p1_desc">Equipment-free fundamentals, automated rest timer, BMI/TDEE calculator, and your last 7 workout logs.</p>
         </article>
         <article class="card glass">
           <span class="tag-pro">PRO</span>
-          <h3 data-i18n="p2_title">Hypertrophy, Fat Loss & Samapta</h3>
-          <p data-i18n="p2_desc">Program Home Dumbbell, Gym Full, serta jalur periodisasi 12 minggu Samapta A & B untuk Calon Taruna, Polri, dan TNI + pelacakan 1RM.</p>
+          <h3 data-i18n="p2_title">Home Gym, Commercial Gym &amp; Samapta</h3>
+          <p data-i18n="p2_desc">Tailored for Standard 3 cm / Olympic 5 cm barbells, owned plate pairs, custom pulley ropes, Commercial Gym powerbuilding, and 12-week Samapta A &amp; B readiness + 1RM tracking.</p>
         </article>
         <article class="card glass">
           <span class="tag-ultra">ULTRA</span>
-          <h3 data-i18n="p3_title">Adaptive Builder & Makro</h3>
-          <p data-i18n="p3_desc">Penyesuaian beban & volume otomatis dari feedback RPE mingguan, target kalori/makro harian, dan tantangan komunitas.</p>
+          <h3 data-i18n="p3_title">Adaptive Builder &amp; Macros</h3>
+          <p data-i18n="p3_desc">Auto-regulated load and volume based on weekly RPE feedback, dynamic daily calorie/macro targets, and monthly community challenges.</p>
         </article>
       </div>
     </section>
 
     <section id="pricing" class="container section">
-      <h2 class="section-title" data-i18n="price_title">Pilih Paket & Aktivasi Instan via QRIS</h2>
+      <h2 class="section-title" data-i18n="price_title">Choose Your Plan &amp; Activate via QRIS</h2>
       <div class="billing-switch">
-        <button id="billMonthly" class="switch-btn active" type="button" data-i18n="bill_monthly">Bulanan</button>
-        <button id="billYearly" class="switch-btn" type="button" data-i18n="bill_yearly">Tahunan (Hemat 34%)</button>
+        <button id="billMonthly" class="switch-btn active" type="button" data-i18n="bill_monthly">Monthly</button>
+        <button id="billYearly" class="switch-btn" type="button" data-i18n="bill_yearly">Yearly (Save 34%)</button>
       </div>
 
       <div class="grid-2 pricing-grid">
         <article class="card glass price-card">
           <div class="price-head">
             <span class="tag-pro">PRO</span>
-            <h3 class="price-val" id="proPrice">Rp 19.000<span>/bln</span></h3>
+            <h3 class="price-val" id="proPrice">Rp 19.000<span>/mo</span></h3>
           </div>
+          <p class="tiny-note" id="proGlobalRef" style="margin-top:-6px;margin-bottom:10px;">Global store reference: $4.99/mo • $39.99/yr</p>
           <ul class="feat-list">
-            <li data-i18n="pro_f1">Semua program Fat Loss, Muscle Gain, Dumbbell & Gym</li>
-            <li data-i18n="pro_f2">Program khusus Kesamaptaan Taruna/Polri/TNI (Samapta A & B)</li>
-            <li data-i18n="pro_f3">Pelacakan 1RM, Progressive Overload & grafik komposisi tubuh</li>
-            <li data-i18n="pro_f4">Panduan gerakan offline, ekspor CSV & kartu ringkasan</li>
+            <li data-i18n="pro_f1">All Fat Loss, Muscle Gain, Home Gym &amp; Commercial Gym programs</li>
+            <li data-i18n="pro_f2">Specialized Police/Military/Academy Samapta A &amp; B prep</li>
+            <li data-i18n="pro_f3">1RM tracking, Plate Calculator (3 cm / 5 cm) &amp; body charts</li>
+            <li data-i18n="pro_f4">Offline movement guides, CSV export &amp; shareable cards</li>
           </ul>
-          <button class="btn btn-primary full-w" onclick="openCheckout('pro')" data-i18n="btn_buy_pro">Aktifkan Pro via QRIS</button>
+          <button class="btn btn-primary full-w" onclick="openCheckout('pro')" data-i18n="btn_buy_pro">Activate Pro via QRIS</button>
         </article>
 
         <article class="card glass price-card featured">
           <div class="price-head">
             <span class="tag-ultra">ULTRA</span>
-            <h3 class="price-val" id="ultraPrice">Rp 49.000<span>/bln</span></h3>
+            <h3 class="price-val" id="ultraPrice">Rp 49.000<span>/mo</span></h3>
           </div>
+          <p class="tiny-note" id="ultraGlobalRef" style="margin-top:-6px;margin-bottom:10px;">Global store reference: $9.99/mo • $79.99/yr</p>
           <ul class="feat-list">
-            <li data-i18n="ultra_f1">Seluruh fitur lengkap paket Pro</li>
-            <li data-i18n="ultra_f2">Penyusun program adaptif otomatis berbasis feedback RPE</li>
-            <li data-i18n="ultra_f3">Kalkulator target kalori & makro harian dinamis</li>
-            <li data-i18n="ultra_f4">Akses tantangan & grup komunitas bulanan</li>
+            <li data-i18n="ultra_f1">Everything in Pro</li>
+            <li data-i18n="ultra_f2">Automatic adaptive program builder from RPE feedback</li>
+            <li data-i18n="ultra_f3">Dynamic daily calorie &amp; macro targets</li>
+            <li data-i18n="ultra_f4">Monthly community challenges &amp; groups</li>
           </ul>
-          <button class="btn btn-primary full-w" onclick="openCheckout('ultra')" data-i18n="btn_buy_ultra">Aktifkan Ultra via QRIS</button>
+          <button class="btn btn-primary full-w" onclick="openCheckout('ultra')" data-i18n="btn_buy_ultra">Activate Ultra via QRIS</button>
         </article>
       </div>
     </section>
   </main>
 
   <footer class="footer container">
-    <p>© 2026 FORTIS by <strong>Axon Labs</strong> • <a href="mailto:fortis.axonlabs@gmail.com">fortis.axonlabs@gmail.com</a> • <a href="terms-privacy.html" data-i18n="nav_terms">Syarat & Privasi</a></p>
+    <p>© 2026 FORTIS by <strong>Axon Labs</strong> • <a href="mailto:fortis.axonlabs@gmail.com">fortis.axonlabs@gmail.com</a> • <a href="terms-privacy.html" data-i18n="nav_terms">Terms &amp; Privacy</a></p>
   </footer>
 
   <div id="qrisModal" class="modal hidden">
     <div class="modal-box glass">
       <button class="modal-close" type="button" onclick="closeCheckout()">✕</button>
-      <h3 id="modalTitle">Aktivasi FORTIS</h3>
-      <p class="modal-sub" data-i18n="modal_sub">Masukkan Device ID dari menu Profile & Settings di aplikasi FORTIS agar lisensi aktif otomatis di perangkat Anda.</p>
+      <h3 id="modalTitle">Activate FORTIS</h3>
+      <p class="modal-sub" data-i18n="modal_sub">Enter your Device ID from Profile &amp; Settings inside the FORTIS app so your license activates automatically.</p>
 
       <div id="stepInput">
         <label class="field-label" for="deviceIdInput">Device ID</label>
-        <input id="deviceIdInput" class="input" type="text" placeholder="Contoh: FORTIS-A1B2C3D4" />
-        <button id="generateQrisBtn" class="btn btn-primary full-w" type="button" onclick="submitQrisOrder()" data-i18n="btn_gen_qris">Buat Kode QRIS</button>
+        <input id="deviceIdInput" class="input" type="text" placeholder="Example: FORTIS-A1B2C3D4" />
+        <button id="generateQrisBtn" class="btn btn-primary full-w" type="button" onclick="submitQrisOrder()" data-i18n="btn_gen_qris">Generate QRIS Code</button>
       </div>
 
       <div id="stepQr" class="hidden qr-box">
         <img id="qrImage" src="" alt="QRIS Payment Code" class="qr-img" />
         <p id="qrAmount" class="qr-amount"></p>
-        <p id="qrStatus" class="qr-status">Menunggu pembayaran QRIS...</p>
+        <p id="qrStatus" class="qr-status">Waiting for QRIS payment...</p>
       </div>
     </div>
   </div>
