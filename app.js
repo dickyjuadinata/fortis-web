@@ -94,8 +94,14 @@ function updatePrices() {
   const proEl = document.getElementById("proPrice");
   const ultraEl = document.getElementById("ultraPrice");
   const suffix = billingCycle === "monthly" ? (currentLang === "id" ? "/bln" : "/mo") : (currentLang === "id" ? "/thn" : "/yr");
-  proEl.innerHTML = `${billingCycle === "monthly" ? "Rp 19.000" : "Rp 149.000"}<span>${suffix}</span>`;
-  ultraEl.innerHTML = `${billingCycle === "monthly" ? "Rp 49.000" : "Rp 399.000"}<span>${suffix}</span>`;
+  const setPrice = (el, amount) => {
+    el.textContent = amount;
+    const sp = document.createElement("span");
+    sp.textContent = suffix;
+    el.appendChild(sp);
+  };
+  setPrice(proEl, billingCycle === "monthly" ? "Rp 19.000" : "Rp 149.000");
+  setPrice(ultraEl, billingCycle === "monthly" ? "Rp 49.000" : "Rp 399.000");
 }
 
 document.getElementById("langToggle").addEventListener("click", () => {
