@@ -1,55 +1,102 @@
+// Replace OWNER/fortis-app with your actual GitHub repository slug.
+const RELEASE_LINKS = {
+  androidApk: "https://github.com/OWNER/fortis-app/releases/latest",
+  iosIpa: "https://github.com/OWNER/fortis-app/releases/latest",
+};
+
 const I18N = {
   en: {
+    nav_features: "Features",
     nav_programs: "Programs",
-    nav_safety: "Youth Safety",
+    nav_how: "How It Works",
     nav_terms: "Terms & Privacy",
-    hero_badge: "PUBLIC BETA • SCIENCE-BASED TRAINING",
-    hero_title: "Forge Real Strength. Science-Backed & Measurable.",
-    hero_sub: "Personalized training built from your exact equipment inventory and physical baseline—from Bodyweight and Home Gym setups to Police, Military & Service Academy Samapta readiness and Youth Athlete development.",
-    dl_android: "Request Android Beta",
-    dl_ios: "Request iOS Beta",
-    dl_note: "Self-service payments are disabled during Public Beta. Need help? Contact fortis.axonlabs@gmail.com.",
-    prog_title: "Science-Based Adaptive Curriculum",
-    p1_title: "Bodyweight & Mobility",
-    p1_desc: "Equipment-free fundamentals, dynamic warm-ups, progressive ramp-up sets, automated rest timer, and trained muscle visual cards.",
-    p2_title: "Home Gym, Commercial Gym & Samapta",
-    p2_desc: "Tailored for Standard 3 cm / Olympic 5 cm barbells, owned plate pairs, powerbuilding, and 12-week Samapta A & B readiness + 1RM tracking.",
-    p3_title: "Community Feed & Muscle Cards",
-    p3_desc: "Finish a session, choose your stats, add a caption or photo, and share your trained muscle card with athletes in your program.",
-    safety_title: "Strict Child & Youth Safety",
-    s1_tag: "AUDIENCE ISOLATION",
-    s1_title: "Youth & Adult Feeds Are Strictly Separated",
-    s1_desc: "Users under 18 or enrolled in Youth Athlete programs are automatically placed in an isolated tier. Adults cannot view, search, follow, or message youth accounts.",
-    s2_tag: "PRIVACY FIRST",
-    s2_title: "DMs Disabled & Minimal Data for Minors",
-    s2_desc: "1-on-1 Direct Messaging is disabled for youth accounts. Body measurements are never publicly displayed, and parents may request data deletion anytime via support.",
+    hero_badge: "BETA RELEASE • COMING SOON TO GOOGLE PLAY",
+    hero_title: "Train Smarter. Track Every Muscle. Built With Science.",
+    hero_sub: "Personalized strength, hypertrophy, and Samapta readiness built around your exact equipment, body baseline, and recovery—complete with post-workout trained muscle cards.",
+    dl_android: "Download Android (.APK)",
+    dl_ios: "Download iOS (.IPA)",
+    dl_note: "Latest beta builds are published on GitHub Releases ahead of full Google Play Store launch.",
+    trust_badge: "Youth-Safe Community • Read Child Protection Policy →",
+    m1: "Exercise Guides",
+    m2: "Auto Progression",
+    m3: "Samapta Readiness",
+    m4: "Age-Isolated Feed",
+    feat_title: "Everything You Need in One Training Companion",
+    feat_sub: "Designed for focused sessions without clutter—from warm-up mobility to sharing your finished muscle map.",
+    f1_title: "Warm-Up → Ramp-Up → Core",
+    f1_desc: "Follow proper sport-science sequencing: dynamic mobility first, automatic ramp-up sets second, then tracked working sets with rest timers.",
+    f2_title: "Trained Muscle Share Cards",
+    f2_desc: "Finish a workout, pick the stats you want to show, add a caption or your own photo, and post your highlighted muscle card to the Feed.",
+    f3_title: "Built Around Your Gear",
+    f3_desc: "Automatic substitutions for joint sensitivities, plate calculators for 3 cm & 5 cm barbells, and saved workout history right on your device.",
+    prog_title: "Training Tracks for Every Goal",
+    p1_title: "Bodyweight & Fat Loss",
+    p1_desc: "Zero-machine strength progression using tempo, leverage, and sustainable conditioning.",
+    p2_title: "Home Gym & Powerbuilding",
+    p2_desc: "Structured hypertrophy and strength blocks tuned to the exact dumbbells, plates, and bars you own.",
+    p3_title: "Samapta & Youth Athlete",
+    p3_desc: "12-week Police/Military/Academy Samapta conditioning and supervised age-appropriate LTAD tracks.",
+    how_title: "How It Works",
+    h1_title: "Set Baseline & Gear",
+    h1_desc: "Choose your goal, weekly schedule, joint filters, and available equipment in under a minute.",
+    h2_title: "Train & Log Sets",
+    h2_desc: "Tap Start Workout, log reps and load with live rest timers, and get progression cues based on RPE.",
+    h3_title: "Share Your Progress",
+    h3_desc: "Review your session summary, highlight trained muscles, and connect with athletes in your program.",
+    cta_title: "Try the Beta Build Today",
+    cta_sub: "Download the latest APK or IPA from GitHub Releases. Full distribution is migrating to Google Play Store.",
   },
   id: {
+    nav_features: "Fitur",
     nav_programs: "Program",
-    nav_safety: "Keamanan Anak",
+    nav_how: "Cara Kerja",
     nav_terms: "Syarat & Privasi",
-    hero_badge: "PUBLIC BETA • LATIHAN BERBASIS SAINS",
-    hero_title: "Bangun Kekuatan Nyata. Terukur & Berbasis Sains.",
-    hero_sub: "Program latihan personal sesuai peralatan dan kondisi fisikmu—mulai dari Bodyweight dan Home Gym hingga kesiapan Samapta TNI/Polri serta pembinaan Youth Athlete.",
-    dl_android: "Minta Beta Android",
-    dl_ios: "Minta Beta iOS",
-    dl_note: "Pembayaran mandiri dinonaktifkan selama Public Beta. Butuh bantuan? Hubungi fortis.axonlabs@gmail.com.",
-    prog_title: "Kurikulum Adaptif Berbasis Sains",
-    p1_title: "Bodyweight & Mobilitas",
-    p1_desc: "Dasar latihan tanpa alat, pemanasan dinamis, set ramp-up progresif, timer istirahat otomatis, dan kartu visual otot terlatih.",
-    p2_title: "Home Gym, Commercial Gym & Samapta",
-    p2_desc: "Disesuaikan untuk barbel 3 cm / 5 cm, stok beban yang dimiliki, powerbuilding, serta kesiapan Samapta A & B 12 minggu + tracking 1RM.",
-    p3_title: "Feed Komunitas & Kartu Otot",
-    p3_desc: "Selesaikan latihan, pilih statistik, tambah caption atau foto, lalu bagikan kartu otot terlatih ke sesama pengguna program.",
-    safety_title: "Perlindungan Anak & Remaja yang Ketat",
-    s1_tag: "ISOLASI AUDIENS",
-    s1_title: "Feed Youth & Dewasa Terpisah Total",
-    s1_desc: "Pengguna di bawah 18 tahun atau di program Youth Athlete otomatis masuk ke ruang terisolasi. Akun dewasa tidak bisa melihat, mencari, mengikuti, atau menghubungi akun youth.",
-    s2_tag: "PRIVASI UTAMA",
-    s2_title: "DM Dimatikan & Data Minimal untuk Anak",
-    s2_desc: "Pesan langsung (DM) 1-on-1 dinonaktifkan untuk akun youth. Ukuran tubuh tidak pernah ditampilkan publik, dan orang tua dapat meminta penghapusan data kapan saja.",
+    hero_badge: "RILIS BETA • SEGERA HADIR DI GOOGLE PLAY",
+    hero_title: "Latihan Lebih Cerdas. Pantau Setiap Otot. Berbasis Sains.",
+    hero_sub: "Program kekuatan, hipertrofi, dan kesiapan Samapta yang disesuaikan dengan alat, kondisi tubuh, dan pemulihanmu—lengkap dengan kartu otot terlatih usai sesi.",
+    dl_android: "Unduh Android (.APK)",
+    dl_ios: "Unduh iOS (.IPA)",
+    dl_note: "Rilis beta terbaru tersedia di GitHub Releases menjelang peluncuran penuh di Google Play Store.",
+    trust_badge: "Komunitas Aman untuk Anak • Baca Kebijakan Perlindungan Anak →",
+    m1: "Panduan Gerakan",
+    m2: "Progres Otomatis",
+    m3: "Kesiapan Samapta",
+    m4: "Feed Terisolasi Usia",
+    feat_title: "Semua Kebutuhan Latihan dalam Satu Aplikasi",
+    feat_sub: "Dirancang fokus tanpa gangguan—mulai dari pemanasan dinamis hingga berbagi peta otot yang baru dilatih.",
+    f1_title: "Warm-Up → Ramp-Up → Inti",
+    f1_desc: "Urutan sesuai sport science: mobilitas dinamis dulu, set ramp-up beban otomatis, lalu set inti dengan timer istirahat.",
+    f2_title: "Kartu Otot Terlatih",
+    f2_desc: "Selesaikan latihan, pilih statistik yang ingin ditampilkan, tambah caption atau foto sendiri, lalu bagikan kartu otot ke Feed.",
+    f3_title: "Menyesuaikan Alat Kamu",
+    f3_desc: "Penggantian gerakan otomatis untuk sendi sensitif, kalkulator beban barbel 3 cm & 5 cm, dan riwayat latihan tersimpan di perangkat.",
+    prog_title: "Pilihan Program Sesuai Tujuan",
+    p1_title: "Bodyweight & Fat Loss",
+    p1_desc: "Progres kekuatan tanpa mesin dengan tempo, leverage, dan pengondisian yang berkelanjutan.",
+    p2_title: "Home Gym & Powerbuilding",
+    p2_desc: "Blok hipertrofi dan kekuatan terstruktur sesuai stok dumbbell, plate, dan barbel yang kamu miliki.",
+    p3_title: "Samapta & Youth Athlete",
+    p3_desc: "Persiapan Samapta TNI/Polri 12 minggu dan program LTAD sesuai usia dengan pengawasan orang tua/pelatih.",
+    how_title: "Cara Kerja",
+    h1_title: "Atur Profil & Alat",
+    h1_desc: "Pilih tujuan, jadwal mingguan, filter sendi sensitif, dan daftar alat dalam hitungan detik.",
+    h2_title: "Latihan & Catat Set",
+    h2_desc: "Tekan Mulai Workout, catat repetisi dan beban dengan timer istirahat, serta panduan progres berbasis RPE.",
+    h3_title: "Bagikan Progresmu",
+    h3_desc: "Lihat ringkasan sesi, sorot otot terlatih, dan terhubung dengan atlet di program yang sama.",
+    cta_title: "Coba Versi Beta Hari Ini",
+    cta_sub: "Unduh APK atau IPA terbaru dari GitHub Releases. Distribusi penuh sedang bermigrasi ke Google Play Store.",
   },
 };
+
+["btnAndroid", "btnAndroid2"].forEach((id) => {
+  const el = document.getElementById(id);
+  if (el) el.href = RELEASE_LINKS.androidApk;
+});
+["btnIos", "btnIos2"].forEach((id) => {
+  const el = document.getElementById(id);
+  if (el) el.href = RELEASE_LINKS.iosIpa;
+});
 
 let currentLang = "en";
 const btn = document.getElementById("langToggle");
@@ -64,7 +111,5 @@ function applyLang(lang) {
   });
 }
 
-if (btn) {
-  btn.addEventListener("click", () => applyLang(currentLang === "en" ? "id" : "en"));
-}
+if (btn) btn.addEventListener("click", () => applyLang(currentLang === "en" ? "id" : "en"));
 applyLang("en");
