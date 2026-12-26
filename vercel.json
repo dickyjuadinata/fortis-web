@@ -1,6 +1,16 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/Fortis.apk",
+      "destination": "https://github.com/dickyjuadinata/fortis-web/releases/latest/download/Fortis.apk"
+    },
+    {
+      "source": "/Fortis.ipa",
+      "destination": "https://github.com/dickyjuadinata/fortis-web/releases/latest/download/Fortis.ipa"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -20,6 +30,10 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' https://qiydjmqmlrxvpnehngpn.supabase.co; frame-ancestors 'none'; base-uri 'self';"
         }
       ]
     }
