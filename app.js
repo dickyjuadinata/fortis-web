@@ -125,3 +125,59 @@ function bindDirectDownloads() {
   });
 }
 bindDirectDownloads();
+
+
+// --- Web Analytics (Visitors & Downloads via Supabase RPC) ---
+const FORTIS_SB_URL = "https://qiydjmqmlrxvpnehngpn.supabase.co";
+const FORTIS_SB_KEY = "sb_publishable_vpQ7qgmu9tMharAgFI1kAA_13iUlI-F";
+
+function getOrCreateFortisVisitorId() {
+  const KEY = "fortis_visitor_id";
+  try {
+    let vid = localStorage.getItem(KEY);
+    if (vid && vid.length >= 10) return vid;
+    vid = (typeof crypto !== "undefined" && crypto.randomUUID)
+      ? crypto.randomUUID()
+      : ("v_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 12));
+    localStorage.setItem(KEY, vid);
+    return vid;
+  } catch (_) {
+    return "v_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 12);
+  }
+}
+
+function logFortisWebEvent(eventType) {
+  try {
+    fetch(`${FORTIS_SB_URL}/rest/v1/rpc/log_web_event`, {
+      method: "POST",
+      headers: {
+        "apikey": FORTIS_SB_KEY,
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        p_event_type: eventType,
+        p_visitor_id: getOrCreateFortisVisitorId(),
+        p_page_path: window.location.pathname || "/",
+        p_referrer: document.referrer ? document.referrer.slice(0, 300) : ""
+      }),
+      keepalive: true
+    }).catch(() => {});
+  } catch (_) {}
+}
+
+try {
+  const PV_KEY = "fortis_pv_logged_v1";
+  if (!sessionStorage.getItem(PV_KEY)) {
+    sessionStorage.setItem(PV_KEY, "1");
+    logFortisWebEvent("page_view");
+  }
+} catch (_) {
+  logFortisWebEvent("page_view");
+}
+
+["btnAndroid", "btnAndroid2"].forEach((id) => {
+  document.getElementById(id)?.addEventListener("click", () => logFortisWebEvent("download_android"));
+});
+["btnIos", "btnIos2"].forEach((id) => {
+  document.getElementById(id)?.addEventListener("click", () => logFortisWebEvent("download_ios"));
+});
