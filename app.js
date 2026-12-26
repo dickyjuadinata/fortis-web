@@ -112,3 +112,35 @@ function applyLang(lang) {
 
 if (btn) btn.addEventListener("click", () => applyLang(currentLang === "en" ? "id" : "en"));
 applyLang("en");
+
+// Auto-resolve exact direct download URLs for .apk and .ipa from latest release (no page redirect)
+async function bindDirectDownloads() {
+  const apiUrl = "https://api.github.com/repos/dickyjuadinata/fortis-web/releases/latest";
+  try {
+    const res = await fetch(apiUrl, { headers: { Accept: "application/vnd.github+json" } });
+    if (!res.ok) return;
+    const data = await res.json();
+    const assets = Array.isArray(data.assets) ? data.assets : [];
+    const apk = assets.find((a) => String(a.name || "").toLowerCase().endsWith(".apk"));
+    const ipa = assets.find((a) => String(a.name || "").toLowerCase().endsWith(".ipa"));
+    if (apk && apk.browser_download_url) {
+      ["btnAndroid", "btnAndroid2"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.href = apk.browser_download_url;
+          el.setAttribute("download", apk.name || "fortis.apk");
+        }
+      });
+    }
+    if (ipa && ipa.browser_download_url) {
+      ["btnIos", "btnIos2"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.href = ipa.browser_download_url;
+          el.setAttribute("download", ipa.name || "fortis.ipa");
+        }
+      });
+    }
+  } catch (_) {}
+}
+bindDirectDownloads();
