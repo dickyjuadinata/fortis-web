@@ -1,7 +1,6 @@
-// Replace OWNER/fortis-app with your actual GitHub repository slug.
 const RELEASE_LINKS = {
-  androidApk: "https://github.com/OWNER/fortis-app/releases/latest",
-  iosIpa: "https://github.com/OWNER/fortis-app/releases/latest",
+  androidApk: "https://github.com/dickyjuadinata/fortis-web/releases/latest",
+  iosIpa: "https://github.com/dickyjuadinata/fortis-web/releases/latest",
 };
 
 const I18N = {
@@ -15,7 +14,7 @@ const I18N = {
     hero_sub: "Personalized strength, hypertrophy, and Samapta readiness built around your exact equipment, body baseline, and recovery—complete with post-workout trained muscle cards.",
     dl_android: "Download Android (.APK)",
     dl_ios: "Download iOS (.IPA)",
-    dl_note: "Latest beta builds are published on GitHub Releases ahead of full Google Play Store launch.",
+    dl_note: "Latest beta builds are available for direct download ahead of full Google Play Store launch.",
     trust_badge: "Youth-Safe Community • Read Child Protection Policy →",
     m1: "Exercise Guides",
     m2: "Auto Progression",
@@ -44,7 +43,7 @@ const I18N = {
     h3_title: "Share Your Progress",
     h3_desc: "Review your session summary, highlight trained muscles, and connect with athletes in your program.",
     cta_title: "Try the Beta Build Today",
-    cta_sub: "Download the latest APK or IPA from GitHub Releases. Full distribution is migrating to Google Play Store.",
+    cta_sub: "Download the latest Android APK or iOS IPA build directly. Full distribution is migrating to Google Play Store.",
   },
   id: {
     nav_features: "Fitur",
@@ -56,7 +55,7 @@ const I18N = {
     hero_sub: "Program kekuatan, hipertrofi, dan kesiapan Samapta yang disesuaikan dengan alat, kondisi tubuh, dan pemulihanmu—lengkap dengan kartu otot terlatih usai sesi.",
     dl_android: "Unduh Android (.APK)",
     dl_ios: "Unduh iOS (.IPA)",
-    dl_note: "Rilis beta terbaru tersedia di GitHub Releases menjelang peluncuran penuh di Google Play Store.",
+    dl_note: "Rilis beta terbaru tersedia untuk unduhan langsung menjelang peluncuran penuh di Google Play Store.",
     trust_badge: "Komunitas Aman untuk Anak • Baca Kebijakan Perlindungan Anak →",
     m1: "Panduan Gerakan",
     m2: "Progres Otomatis",
@@ -85,7 +84,7 @@ const I18N = {
     h3_title: "Bagikan Progresmu",
     h3_desc: "Lihat ringkasan sesi, sorot otot terlatih, dan terhubung dengan atlet di program yang sama.",
     cta_title: "Coba Versi Beta Hari Ini",
-    cta_sub: "Unduh APK atau IPA terbaru dari GitHub Releases. Distribusi penuh sedang bermigrasi ke Google Play Store.",
+    cta_sub: "Unduh versi terbaru Android APK atau iOS IPA secara langsung. Distribusi penuh sedang bermigrasi ke Google Play Store.",
   },
 };
 
